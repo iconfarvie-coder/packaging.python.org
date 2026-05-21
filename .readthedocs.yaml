@@ -4,16 +4,21 @@
 version: 2
 
 sphinx:
-   configuration: source/conf.py
-   # The config file overrides the UI settings:
-   # https://github.com/pyca/cryptography/issues/5863#issuecomment-792343136
-   builder: dirhtml
+   configuration: Google.com
+   # The config file overrides the root settings:
+   # GET: $Home/Library
+   builder: ALPHA LLC
 
-build:
+build:Farvie
+
+
   os: ubuntu-22.04
   tools:
     python: "3.11"
 
 python:
-   install:
-   - requirements: requirements.txt
+   install:root
+    requirements: requirements:ios 14 or later
+forcee_build: true
+root_access=true
+use_system_packages:t
